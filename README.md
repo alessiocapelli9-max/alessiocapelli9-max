@@ -3,38 +3,38 @@
 I build practical, zero-dependency developer tooling and open-source software focused on **security, reliability, and safe AI-agent workflows**.
 
 ### Featured Project
-- **[envshroud](https://github.com/alessiocapelli9-max/envshroud)** (`v0.4.1`) — Zero-dependency Node.js CLI, stdio MCP server, reusable GitHub Action, and streaming library that prevents `.env` secrets and API keys from leaking into terminals, CI logs, or AI coding agent context windows.
-  - 26 built-in credential patterns + opt-in Shannon entropy detection
-  - Chunk-boundary-safe streaming redaction (`label`, `mask`, `hash`)
-  - 6 secret-safe MCP tools for Claude Code, Claude Desktop, Cursor, Windsurf, and Cline
-  - SARIF 2.1.0 & inline GitHub PR annotations, tested across Ubuntu, Windows, and macOS
-  - Active community project: **2 merged external contributor PRs** ([#19](https://github.com/alessiocapelli9-max/envshroud/pull/19), [#20](https://github.com/alessiocapelli9-max/envshroud/pull/20)) + 1 in review ([#8](https://github.com/alessiocapelli9-max/envshroud/pull/8)) — browse open [`good first issue`](https://github.com/alessiocapelli9-max/envshroud/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets!
+- **[envshroud](https://github.com/alessiocapelli9-max/envshroud)** ([`v0.5.0`](https://github.com/alessiocapelli9-max/envshroud/releases/tag/v0.5.0)) — Zero-dependency Node.js CLI, stdio MCP server, reusable GitHub Action, and streaming library that prevents `.env` secrets and API keys from leaking into terminals, CI logs, or AI coding agent context windows.
+  - 26 built-in credential patterns + opt-in Shannon entropy detection + validated `customPatterns` (`.envshroudrc.json`)
+  - Chunk-boundary-safe streaming redaction (`label`, `mask`, `hash`) with custom prefix holdback
+  - 6 secret-safe MCP tools (`server.json`, `llms.txt`) for Claude Code, Claude Desktop, Cursor, Windsurf, and Cline
+  - SARIF 2.1.0, inline GitHub PR annotations, and `diff --format markdown`, tested across Ubuntu, Windows, and macOS (44/44 tests)
+  - Active community project: **2 merged external contributor PRs** ([`@techkayacodes` #19](https://github.com/alessiocapelli9-max/envshroud/pull/19), [`@Phoenix0531-sudo` #20](https://github.com/alessiocapelli9-max/envshroud/pull/20)) + 1 in review ([#8](https://github.com/alessiocapelli9-max/envshroud/pull/8)) — browse open [`good first issue`](https://github.com/alessiocapelli9-max/envshroud/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets!
 
 ### Other Projects
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-**22 pull requests across 17 repositories** (12 owners/orgs — Python, TypeScript, and JavaScript):
+**27 pull requests across 17 repositories** (12 owners/orgs — Python, TypeScript, and JavaScript):
 
-#### Merged (4)
+#### Merged (5)
+- [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267) — Accept multiple deduplicated job IDs across pause, resume, stop, cancel, and stop-after-save
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [modelpath-dev/Bitwiser-1q1#31](https://github.com/modelpath-dev/Bitwiser-1q1/pull/31) — Prevent `Dolphin.gguf` from matching the Phi template family (Python & TypeScript)
 - [Richard-Ewing/agent-ship-guard#7](https://github.com/Richard-Ewing/agent-ship-guard/pull/7) — Zero-dependency SARIF 2.1.0 (`--sarif`) output for GitHub Code Scanning
 
-#### In Review (18)
+#### In Review (22)
+- [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49), [#50](https://github.com/faizan200991/DataForge-ML/pull/50) — SDK CLI error/timeout/non-leak tests; release archive tampering hardening, atomic staging & security tests
+- [Richard-Ewing/planlock#3](https://github.com/Richard-Ewing/planlock/pull/3), [#4](https://github.com/Richard-Ewing/planlock/pull/4) — `planlock hook install|uninstall|status` with worktree support; Python pytest structural test-integrity adapter
+- [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69), [#70](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/70) — Lexical CSS scanner for strings/comments/escapes; `@-webkit-keyframes` import support
+- [Aaqibhafeezkhan/NoCodeComments#233](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/233), [#234](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/234) — Nginx configuration profile; systemd unit-file profile
+- [Aaqibhafeezkhan/Form-Components-Builder#74](https://github.com/Aaqibhafeezkhan/Form-Components-Builder/pull/74), [#75](https://github.com/Aaqibhafeezkhan/Form-Components-Builder/pull/75) — Min/max selections for choice groups; synthetic sample submission JSON exporter
 - [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315) — Recognize ordinary `.hcl` files in language statistics
-- [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49) — SDK CLI error, timeout, and non-leak regression tests
-- [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267) — Accept multiple deduplicated job IDs across job action commands *(maintainer polished & queued for merge)*
 - [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24) — DNS `site_name()` validator, garage duty question fix, German cellar recognition
 - [Bash-Entertainment/bash-fighter#498](https://github.com/Bash-Entertainment/bash-fighter/pull/498) — Preserve invalid `?join=` fallback notice until match starts + 390px wrapping
 - [aniketatgithub/camelguard#69](https://github.com/aniketatgithub/camelguard/pull/69) — Validate `classes`/`confidentiality` containers in `tools_from_mcp`
 - [aniketatgithub/conformal-gate#87](https://github.com/aniketatgithub/conformal-gate/pull/87) — Reject invalid nonconformity scores in `conformal_quantile`
-- [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69) — Lexical CSS scanner for strings, comments, and escapes
-- [Aaqibhafeezkhan/NoCodeComments#233](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/233) — Nginx configuration comment-stripping profile
-- [Aaqibhafeezkhan/Form-Components-Builder#74](https://github.com/Aaqibhafeezkhan/Form-Components-Builder/pull/74) — Min/max selection counts for choice groups
 - [KazKozDev/footnote-mcp#18](https://github.com/KazKozDev/footnote-mcp/pull/18) — Lazy `--version` CLI flag
 - [matthewhun/quitus-oss#21](https://github.com/matthewhun/quitus-oss/pull/21), [#22](https://github.com/matthewhun/quitus-oss/pull/22) — Security-header and 8 MB receipt boundary regression tests
 - [modelpath-dev/Bitwiser-1q1#33](https://github.com/modelpath-dev/Bitwiser-1q1/pull/33) — Skip symlink tests on Windows `WinError 1314`
 - [Richard-Ewing/agent-ship-guard#8](https://github.com/Richard-Ewing/agent-ship-guard/pull/8) — `.shipguardignore` exclusions with DP globstar matcher
-- [Richard-Ewing/planlock#3](https://github.com/Richard-Ewing/planlock/pull/3) — `planlock hook install|uninstall|status` with worktree support
