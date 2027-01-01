@@ -16,8 +16,8 @@ I build practical, zero-dependency developer tooling and open-source software fo
 ### Open Source Contributions
 **39 pull requests across 23 repositories** (16 owners/orgs — Python, TypeScript, and JavaScript):
 
-#### Merged (15)
-- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24) — DNS `site_name()` validator, garage duty question fix, German cellar recognition
+#### Merged (16)
+- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24), [#27](https://github.com/bahadirgezer/open-house/pull/27) — DNS `site_name()` validator, garage duty question fix, German cellar recognition, `--preview <hostname>`
 - [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267), [#284](https://github.com/Ibrahem-al/loadcap/pull/284) — Multiple deduplicated job IDs; `pause --all` / `resume --all`
 - [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315) — Recognize ordinary `.hcl` files in language statistics
 - [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49), [#50](https://github.com/faizan200991/DataForge-ML/pull/50) — SDK CLI error/timeout/non-leak tests; release archive tampering hardening & atomic staging
@@ -27,8 +27,7 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 
-#### In Review (23)
-- [bahadirgezer/open-house#27](https://github.com/bahadirgezer/open-house/pull/27) — Add `--preview <hostname>` to `deploy/steps.py`
+#### In Review (22)
 - [UnknownObject777/gstack-ui-qa#33](https://github.com/UnknownObject777/gstack-ui-qa/pull/33), [#34](https://github.com/UnknownObject777/gstack-ui-qa/pull/34), [#36](https://github.com/UnknownObject777/gstack-ui-qa/pull/36) — `run_id` path-traversal validation; run-relative & URL-encoded thumbnails; Linux + Windows CI workflow
 - [ostrojs/http#48](https://github.com/ostrojs/http/pull/48) — Edge-case unit tests for `Request.only/except/boolean` and `Response` helpers
 - [ostrojs/filesystem#32](https://github.com/ostrojs/filesystem/pull/32) — Implement `has()`, `delete()`, and `move()` on S3 adapter
