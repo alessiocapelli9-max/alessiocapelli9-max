@@ -3,18 +3,36 @@
 I build practical, zero-dependency developer tooling and open-source software focused on **security, reliability, and safe AI-agent workflows**.
 
 ### Featured Project
-- **[envshroud](https://github.com/alessiocapelli9-max/envshroud)** — Zero-dependency Node.js CLI, stdio MCP server, reusable GitHub Action, and streaming library that prevents `.env` secrets and API keys from leaking into terminals, CI logs, or AI coding agent context windows.
+- **[envshroud](https://github.com/alessiocapelli9-max/envshroud)** (`v0.4.1`) — Zero-dependency Node.js CLI, stdio MCP server, reusable GitHub Action, and streaming library that prevents `.env` secrets and API keys from leaking into terminals, CI logs, or AI coding agent context windows.
   - 26 built-in credential patterns + opt-in Shannon entropy detection
   - Chunk-boundary-safe streaming redaction (`label`, `mask`, `hash`)
   - 6 secret-safe MCP tools for Claude Code, Claude Desktop, Cursor, Windsurf, and Cline
   - SARIF 2.1.0 & inline GitHub PR annotations, tested across Ubuntu, Windows, and macOS
+  - Welcoming contributors — browse open [`good first issue`](https://github.com/alessiocapelli9-max/envshroud/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets (first external contributor PR already in review!)
 
 ### Other Projects
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-Recent merged fixes across community projects:
+**20 pull requests across 15 repositories** (10 owners/orgs — Python, TypeScript, and JavaScript):
+
+#### Merged (4)
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [modelpath-dev/Bitwiser-1q1#31](https://github.com/modelpath-dev/Bitwiser-1q1/pull/31) — Prevent `Dolphin.gguf` from matching the Phi template family (Python & TypeScript)
 - [Richard-Ewing/agent-ship-guard#7](https://github.com/Richard-Ewing/agent-ship-guard/pull/7) — Zero-dependency SARIF 2.1.0 (`--sarif`) output for GitHub Code Scanning
+
+#### In Review (16)
+- [aniketatgithub/camelguard#69](https://github.com/aniketatgithub/camelguard/pull/69) — Validate `classes`/`confidentiality` containers in `tools_from_mcp`
+- [aniketatgithub/conformal-gate#87](https://github.com/aniketatgithub/conformal-gate/pull/87) — Reject invalid nonconformity scores in `conformal_quantile`
+- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24) — DNS `site_name()` validator, garage duty question fix, German cellar recognition
+- [Bash-Entertainment/bash-fighter#498](https://github.com/Bash-Entertainment/bash-fighter/pull/498) — Preserve invalid `?join=` fallback notice until match starts + 390px wrapping
+- [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267) — Accept multiple deduplicated job IDs across job action commands
+- [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69) — Lexical CSS scanner for strings, comments, and escapes
+- [Aaqibhafeezkhan/NoCodeComments#233](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/233) — Nginx configuration comment-stripping profile
+- [Aaqibhafeezkhan/Form-Components-Builder#74](https://github.com/Aaqibhafeezkhan/Form-Components-Builder/pull/74) — Min/max selection counts for choice groups
+- [KazKozDev/footnote-mcp#18](https://github.com/KazKozDev/footnote-mcp/pull/18) — Lazy `--version` CLI flag
+- [matthewhun/quitus-oss#21](https://github.com/matthewhun/quitus-oss/pull/21), [#22](https://github.com/matthewhun/quitus-oss/pull/22) — Security-header and 8 MB receipt boundary regression tests
+- [modelpath-dev/Bitwiser-1q1#33](https://github.com/modelpath-dev/Bitwiser-1q1/pull/33) — Skip symlink tests on Windows `WinError 1314`
+- [Richard-Ewing/agent-ship-guard#8](https://github.com/Richard-Ewing/agent-ship-guard/pull/8) — `.shipguardignore` exclusions with DP globstar matcher
+- [Richard-Ewing/planlock#3](https://github.com/Richard-Ewing/planlock/pull/3) — `planlock hook install|uninstall|status` with worktree support
