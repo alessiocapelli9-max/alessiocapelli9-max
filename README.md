@@ -14,10 +14,13 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-**50 pull requests across 29 repositories** (20 owners/orgs — Python, TypeScript, and JavaScript):
+**54 pull requests across 31 repositories** (22 owners/orgs — Python, TypeScript, and JavaScript):
 
-#### Merged (19)
-- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24), [#27](https://github.com/bahadirgezer/open-house/pull/27), [#32](https://github.com/bahadirgezer/open-house/pull/32) — DNS `site_name()` validator, garage duty question fix, German cellar recognition, `--preview <hostname>`, keep included garage after `no extra costs`
+#### Merged (23)
+- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24), [#27](https://github.com/bahadirgezer/open-house/pull/27), [#31](https://github.com/bahadirgezer/open-house/pull/31), [#32](https://github.com/bahadirgezer/open-house/pull/32) — DNS `site_name()` validator, EN/NL/FR garage duty question fixes, German cellar recognition, `--preview <hostname>`, keep included garage after `no extra costs`
+- [esploro-group/carveout#160](https://github.com/esploro-group/carveout/pull/160) — Enforce `StrictBool` on MCP `check_action` `require_approved`
+- [liuhaolin07/vulngate#25](https://github.com/liuhaolin07/vulngate/pull/25) — Ruby `Gemfile.lock` dependency adapter (TypeScript, supply-chain security)
+- [KazKozDev/footnote-mcp#18](https://github.com/KazKozDev/footnote-mcp/pull/18) — Lazy `--version` CLI flag
 - [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267), [#284](https://github.com/Ibrahem-al/loadcap/pull/284) — Multiple deduplicated job IDs; `pause --all` / `resume --all`
 - [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315), [#336](https://github.com/study8677/architecture-copilot/pull/336) — Recognize `.hcl` files in language stats; recognize named LuaRocks `.rockspec` manifests
 - [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49), [#50](https://github.com/faizan200991/DataForge-ML/pull/50) — SDK CLI error/timeout/non-leak tests; release archive tampering hardening & atomic staging
@@ -28,15 +31,14 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 
 #### In Review (30)
-- [liuhaolin07/vulngate#25](https://github.com/liuhaolin07/vulngate/pull/25) — Ruby `Gemfile.lock` dependency adapter (TypeScript, supply-chain security)
+- [debkrm/vantage#78](https://github.com/debkrm/vantage/pull/78) — Storage tests for `buildCurl` and `listTestSets` (TypeScript API record/replay CLI)
+- [kartik70/oss-scout-plugin#6](https://github.com/kartik70/oss-scout-plugin/pull/6) — Standard-library `unittest` suite for `repo_cooldown.py`
+- [study8677/memobox#99](https://github.com/study8677/memobox/pull/99), [#102](https://github.com/study8677/memobox/pull/102) — Group C `stale_memory_misuses` count in text summary; unambiguous maintenance % near 20% cutoff
+- [study8677/architecture-copilot#338](https://github.com/study8677/architecture-copilot/pull/338), [#349](https://github.com/study8677/architecture-copilot/pull/349) — Recognize `Program.vb` as a .NET entry candidate; count `Rakefile` and `.rake` files as Ruby
 - [ayanzaman1818-cell/NotchFly#6](https://github.com/ayanzaman1818-cell/NotchFly/pull/6) — Unit tests for universal BYOK LLM provider resolver (`brain/providers.py`)
 - [ontaraai1207/artifactlens#7](https://github.com/ontaraai1207/artifactlens/pull/7) — Regression test separating `Escape` vs `Clear filters` in offline report
 - [ontaraai1207/linkproof#7](https://github.com/ontaraai1207/linkproof/pull/7) — Case-insensitive search test across original and replacement URLs
-- [study8677/memobox#99](https://github.com/study8677/memobox/pull/99) — Display group C `stale_memory_misuses` count in evaluation text summary
 - [esploro-group/carveout#161](https://github.com/esploro-group/carveout/pull/161) — Mark scenarios as `not run` in `carveout report` when blocked by lint errors
-- [study8677/architecture-copilot#338](https://github.com/study8677/architecture-copilot/pull/338) — Recognize `Program.vb` as a .NET entry candidate
-- [esploro-group/carveout#160](https://github.com/esploro-group/carveout/pull/160) — Enforce `StrictBool` on MCP `check_action` `require_approved`
-- [bahadirgezer/open-house#31](https://github.com/bahadirgezer/open-house/pull/31) — Recognise Dutch and French garage duty questions
 - [UnknownObject777/gstack-ui-qa#33](https://github.com/UnknownObject777/gstack-ui-qa/pull/33), [#34](https://github.com/UnknownObject777/gstack-ui-qa/pull/34), [#36](https://github.com/UnknownObject777/gstack-ui-qa/pull/36) — `run_id` path-traversal validation; run-relative & URL-encoded thumbnails; Linux + Windows CI workflow
 - [ostrojs/http#48](https://github.com/ostrojs/http/pull/48) — Edge-case unit tests for `Request.only/except/boolean` and `Response` helpers
 - [ostrojs/filesystem#32](https://github.com/ostrojs/filesystem/pull/32) — Implement `has()`, `delete()`, and `move()` on S3 adapter
@@ -50,7 +52,6 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - [Bash-Entertainment/bash-fighter#498](https://github.com/Bash-Entertainment/bash-fighter/pull/498) — Preserve invalid `?join=` fallback notice until match starts + 390px wrapping
 - [aniketatgithub/camelguard#69](https://github.com/aniketatgithub/camelguard/pull/69) — Validate `classes`/`confidentiality` containers in `tools_from_mcp`
 - [aniketatgithub/conformal-gate#87](https://github.com/aniketatgithub/conformal-gate/pull/87) — Reject invalid nonconformity scores in `conformal_quantile`
-- [KazKozDev/footnote-mcp#18](https://github.com/KazKozDev/footnote-mcp/pull/18) — Lazy `--version` CLI flag
 - [matthewhun/quitus-oss#21](https://github.com/matthewhun/quitus-oss/pull/21), [#22](https://github.com/matthewhun/quitus-oss/pull/22) — Security-header and 8 MB receipt boundary regression tests
 
 #### Closed / Superseded (1)
