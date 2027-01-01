@@ -1,8 +1,8 @@
-# Hi, I'm Alessio Capelli 👋
+# hi, I'm alessio capelli
 
-I build practical, zero-dependency developer tooling and open-source software focused on **security, reliability, and safe AI-agent workflows**.
+I build practical, zero-dependency developer tooling and open-source software focused on reliability & AI-agent workflows.
 
-### Featured Project
+Most Important Project(s)
 - **[envshroud](https://github.com/alessiocapelli9-max/envshroud)** (`v0.4.1`) — Zero-dependency Node.js CLI, stdio MCP server, reusable GitHub Action, and streaming library that prevents `.env` secrets and API keys from leaking into terminals, CI logs, or AI coding agent context windows.
   - 26 built-in credential patterns + opt-in Shannon entropy detection
   - Chunk-boundary-safe streaming redaction (`label`, `mask`, `hash`)
@@ -10,11 +10,11 @@ I build practical, zero-dependency developer tooling and open-source software fo
   - SARIF 2.1.0 & inline GitHub PR annotations, tested across Ubuntu, Windows, and macOS
   - Welcoming contributors — browse open [`good first issue`](https://github.com/alessiocapelli9-max/envshroud/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets (first external contributor PR already in review!)
 
-### Other Projects
-- **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
+Other Projects
+- [relay](https://github.com/alessiocapelli9-max/relay) — family caregiving app (Congressional App Challenge)
 
-### Open Source Contributions
-**20 pull requests across 15 repositories** (10 owners/orgs — Python, TypeScript, and JavaScript):
+Open Source Contributions
+20 pull requests across 15 repositories (10 owners/orgs — Python, TypeScript, and JavaScript):
 
 #### Merged (4)
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
