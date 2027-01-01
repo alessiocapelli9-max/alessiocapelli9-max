@@ -14,7 +14,7 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-**35 pull requests across 22 repositories** (16 owners/orgs — Python, TypeScript, and JavaScript):
+**36 pull requests across 23 repositories** (16 owners/orgs — Python, TypeScript, and JavaScript):
 
 #### Merged (11)
 - [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315) — Recognize ordinary `.hcl` files in language statistics
@@ -29,7 +29,8 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 
-#### In Review (24)
+#### In Review (25)
+- [ostrojs/http#48](https://github.com/ostrojs/http/pull/48) — Edge-case unit tests for `Request.only/except/boolean` and `Response` helpers
 - [ostrojs/filesystem#32](https://github.com/ostrojs/filesystem/pull/32) — Implement `has()`, `delete()`, and `move()` on S3 adapter
 - [ostrojs/installer#42](https://github.com/ostrojs/installer/pull/42) — Set `typescript: false` in `config/app.js` for pure JS apps
 - [modelpath-dev/Bitwiser-1q1#33](https://github.com/modelpath-dev/Bitwiser-1q1/pull/33), [#35](https://github.com/modelpath-dev/Bitwiser-1q1/pull/35) — Skip symlink tests on Windows `WinError 1314`; run web tests in contributor checks workflow
