@@ -14,9 +14,10 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-**36 pull requests across 23 repositories** (16 owners/orgs — Python, TypeScript, and JavaScript):
+**38 pull requests across 23 repositories** (16 owners/orgs — Python, TypeScript, and JavaScript):
 
-#### Merged (11)
+#### Merged (12)
+- [Ibrahem-al/loadcap#284](https://github.com/Ibrahem-al/loadcap/pull/284) — Add `--all` to `pause` and `resume`
 - [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315) — Recognize ordinary `.hcl` files in language statistics
 - [faizan200991/DataForge-ML#50](https://github.com/faizan200991/DataForge-ML/pull/50) — Release archive tampering hardening, atomic staging & security tests
 - [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49) — SDK CLI error, timeout, and non-leak regression tests
@@ -29,13 +30,14 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 
-#### In Review (25)
+#### In Review (26)
+- [Ibrahem-al/loadcap#290](https://github.com/Ibrahem-al/loadcap/pull/290) — Print `Undo:` line after `slots set` / `slots remove`
+- [UnknownObject777/gstack-ui-qa#36](https://github.com/UnknownObject777/gstack-ui-qa/pull/36) — Linux + Windows GitHub Actions CI workflow
 - [ostrojs/http#48](https://github.com/ostrojs/http/pull/48) — Edge-case unit tests for `Request.only/except/boolean` and `Response` helpers
 - [ostrojs/filesystem#32](https://github.com/ostrojs/filesystem/pull/32) — Implement `has()`, `delete()`, and `move()` on S3 adapter
 - [ostrojs/installer#42](https://github.com/ostrojs/installer/pull/42) — Set `typescript: false` in `config/app.js` for pure JS apps
 - [modelpath-dev/Bitwiser-1q1#33](https://github.com/modelpath-dev/Bitwiser-1q1/pull/33), [#35](https://github.com/modelpath-dev/Bitwiser-1q1/pull/35) — Skip symlink tests on Windows `WinError 1314`; run web tests in contributor checks workflow
 - [UnknownObject777/gstack-ui-qa#33](https://github.com/UnknownObject777/gstack-ui-qa/pull/33), [#34](https://github.com/UnknownObject777/gstack-ui-qa/pull/34) — Validate `run_id` against path traversal; resolve relative screenshot paths & URL-encode thumb links
-- [Ibrahem-al/loadcap#284](https://github.com/Ibrahem-al/loadcap/pull/284) — Add `--all` to `pause` and `resume` *(tested live by maintainer, 11/11 CI green)*
 - [EricJunior1/savewise-statement-importer#17](https://github.com/EricJunior1/savewise-statement-importer/pull/17) — Reject impossible clock times in `parseStatementDate`
 - [Master-Bruce-Wayne/Xpenzee#43](https://github.com/Master-Bruce-Wayne/Xpenzee/pull/43) — Use unique React `useId()` for `Dialog` title label
 - [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69), [#70](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/70) — Lexical CSS scanner for strings/comments/escapes; `@-webkit-keyframes` import support
