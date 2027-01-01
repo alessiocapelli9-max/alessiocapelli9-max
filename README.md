@@ -14,31 +14,34 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-**45 pull requests across 24 repositories** (17 owners/orgs — Python, TypeScript, and JavaScript):
+**50 pull requests across 29 repositories** (20 owners/orgs — Python, TypeScript, and JavaScript):
 
-#### Merged (16)
-- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24), [#27](https://github.com/bahadirgezer/open-house/pull/27) — DNS `site_name()` validator, garage duty question fix, German cellar recognition, `--preview <hostname>`
+#### Merged (19)
+- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24), [#27](https://github.com/bahadirgezer/open-house/pull/27), [#32](https://github.com/bahadirgezer/open-house/pull/32) — DNS `site_name()` validator, garage duty question fix, German cellar recognition, `--preview <hostname>`, keep included garage after `no extra costs`
 - [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267), [#284](https://github.com/Ibrahem-al/loadcap/pull/284) — Multiple deduplicated job IDs; `pause --all` / `resume --all`
-- [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315) — Recognize ordinary `.hcl` files in language statistics
+- [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315), [#336](https://github.com/study8677/architecture-copilot/pull/336) — Recognize `.hcl` files in language stats; recognize named LuaRocks `.rockspec` manifests
 - [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49), [#50](https://github.com/faizan200991/DataForge-ML/pull/50) — SDK CLI error/timeout/non-leak tests; release archive tampering hardening & atomic staging
 - [Richard-Ewing/planlock#3](https://github.com/Richard-Ewing/planlock/pull/3), [#4](https://github.com/Richard-Ewing/planlock/pull/4) — `planlock hook install|uninstall|status` with worktree support; Python pytest test-integrity adapter
 - [Richard-Ewing/agent-ship-guard#7](https://github.com/Richard-Ewing/agent-ship-guard/pull/7), [#8](https://github.com/Richard-Ewing/agent-ship-guard/pull/8) — Zero-dependency SARIF 2.1.0 (`--sarif`); `.shipguardignore` with DP globstar matcher
-- [modelpath-dev/Bitwiser-1q1#31](https://github.com/modelpath-dev/Bitwiser-1q1/pull/31) — Prevent `Dolphin.gguf` from matching the Phi template family (Python & TypeScript)
+- [modelpath-dev/Bitwiser-1q1#31](https://github.com/modelpath-dev/Bitwiser-1q1/pull/31), [#33](https://github.com/modelpath-dev/Bitwiser-1q1/pull/33) — Prevent `Dolphin.gguf` from matching the Phi template family; skip symlink tests on Windows `WinError 1314`
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 
-#### In Review (28)
+#### In Review (30)
+- [liuhaolin07/vulngate#25](https://github.com/liuhaolin07/vulngate/pull/25) — Ruby `Gemfile.lock` dependency adapter (TypeScript, supply-chain security)
+- [ayanzaman1818-cell/NotchFly#6](https://github.com/ayanzaman1818-cell/NotchFly/pull/6) — Unit tests for universal BYOK LLM provider resolver (`brain/providers.py`)
+- [ontaraai1207/artifactlens#7](https://github.com/ontaraai1207/artifactlens/pull/7) — Regression test separating `Escape` vs `Clear filters` in offline report
+- [ontaraai1207/linkproof#7](https://github.com/ontaraai1207/linkproof/pull/7) — Case-insensitive search test across original and replacement URLs
+- [study8677/memobox#99](https://github.com/study8677/memobox/pull/99) — Display group C `stale_memory_misuses` count in evaluation text summary
 - [esploro-group/carveout#161](https://github.com/esploro-group/carveout/pull/161) — Mark scenarios as `not run` in `carveout report` when blocked by lint errors
 - [study8677/architecture-copilot#338](https://github.com/study8677/architecture-copilot/pull/338) — Recognize `Program.vb` as a .NET entry candidate
-- [bahadirgezer/open-house#32](https://github.com/bahadirgezer/open-house/pull/32) — Keep included garage after `no extra costs`
 - [esploro-group/carveout#160](https://github.com/esploro-group/carveout/pull/160) — Enforce `StrictBool` on MCP `check_action` `require_approved`
-- [study8677/architecture-copilot#336](https://github.com/study8677/architecture-copilot/pull/336) — Recognize named LuaRocks `.rockspec` manifests
 - [bahadirgezer/open-house#31](https://github.com/bahadirgezer/open-house/pull/31) — Recognise Dutch and French garage duty questions
 - [UnknownObject777/gstack-ui-qa#33](https://github.com/UnknownObject777/gstack-ui-qa/pull/33), [#34](https://github.com/UnknownObject777/gstack-ui-qa/pull/34), [#36](https://github.com/UnknownObject777/gstack-ui-qa/pull/36) — `run_id` path-traversal validation; run-relative & URL-encoded thumbnails; Linux + Windows CI workflow
 - [ostrojs/http#48](https://github.com/ostrojs/http/pull/48) — Edge-case unit tests for `Request.only/except/boolean` and `Response` helpers
 - [ostrojs/filesystem#32](https://github.com/ostrojs/filesystem/pull/32) — Implement `has()`, `delete()`, and `move()` on S3 adapter
 - [ostrojs/installer#42](https://github.com/ostrojs/installer/pull/42) — Set `typescript: false` in `config/app.js` for pure JS apps
-- [modelpath-dev/Bitwiser-1q1#33](https://github.com/modelpath-dev/Bitwiser-1q1/pull/33), [#35](https://github.com/modelpath-dev/Bitwiser-1q1/pull/35) — Skip symlink tests on Windows `WinError 1314`; run web tests in contributor checks workflow
+- [modelpath-dev/Bitwiser-1q1#35](https://github.com/modelpath-dev/Bitwiser-1q1/pull/35) — Run web tests in contributor checks workflow (approved)
 - [EricJunior1/savewise-statement-importer#17](https://github.com/EricJunior1/savewise-statement-importer/pull/17) — Reject impossible clock times in `parseStatementDate`
 - [Master-Bruce-Wayne/Xpenzee#43](https://github.com/Master-Bruce-Wayne/Xpenzee/pull/43) — Use unique React `useId()` for `Dialog` title label
 - [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69), [#70](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/70) — Lexical CSS scanner; `@-webkit-keyframes` import support
@@ -49,3 +52,6 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - [aniketatgithub/conformal-gate#87](https://github.com/aniketatgithub/conformal-gate/pull/87) — Reject invalid nonconformity scores in `conformal_quantile`
 - [KazKozDev/footnote-mcp#18](https://github.com/KazKozDev/footnote-mcp/pull/18) — Lazy `--version` CLI flag
 - [matthewhun/quitus-oss#21](https://github.com/matthewhun/quitus-oss/pull/21), [#22](https://github.com/matthewhun/quitus-oss/pull/22) — Security-header and 8 MB receipt boundary regression tests
+
+#### Closed / Superseded (1)
+- [Ibrahem-al/loadcap#290](https://github.com/Ibrahem-al/loadcap/pull/290) — Slots Undo line (crossed paths with identical solution merged via `#287`)
