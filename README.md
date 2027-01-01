@@ -1,20 +1,20 @@
-# hi, i'm alessio capelli
+# Hi, I'm Alessio Capelli 👋
 
-I build practical, zero-dependency developer tooling and open-source software focused on reliability & AI-agent workflows.
+I build practical, zero-dependency developer tooling and open-source software focused on **security, reliability, and safe AI-agent workflows**.
 
-Most Important Project(s)
+### Featured Project
 - **[envshroud](https://github.com/alessiocapelli9-max/envshroud)** (`v0.4.1`) — Zero-dependency Node.js CLI, stdio MCP server, reusable GitHub Action, and streaming library that prevents `.env` secrets and API keys from leaking into terminals, CI logs, or AI coding agent context windows.
   - 26 built-in credential patterns + opt-in Shannon entropy detection
   - Chunk-boundary-safe streaming redaction (`label`, `mask`, `hash`)
   - 6 secret-safe MCP tools for Claude Code, Claude Desktop, Cursor, Windsurf, and Cline
   - SARIF 2.1.0 & inline GitHub PR annotations, tested across Ubuntu, Windows, and macOS
-  - Welcoming contributors — browse open [`good first issue`](https://github.com/alessiocapelli9-max/envshroud/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets (first external contributor PR already in review!)
+  - Active community project: **2 merged external contributor PRs** ([#19](https://github.com/alessiocapelli9-max/envshroud/pull/19), [#20](https://github.com/alessiocapelli9-max/envshroud/pull/20)) + 1 in review ([#8](https://github.com/alessiocapelli9-max/envshroud/pull/8)) — browse open [`good first issue`](https://github.com/alessiocapelli9-max/envshroud/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) tickets!
 
-Other Projects
-- [relay](https://github.com/alessiocapelli9-max/relay) — family caregiving app (Congressional App Challenge)
+### Other Projects
+- **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
-Open Source Contributions
-20 pull requests across 15 repositories (10 owners/orgs — Python, TypeScript, and JavaScript):
+### Open Source Contributions
+**22 pull requests across 17 repositories** (12 owners/orgs — Python, TypeScript, and JavaScript):
 
 #### Merged (4)
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
@@ -22,12 +22,14 @@ Open Source Contributions
 - [modelpath-dev/Bitwiser-1q1#31](https://github.com/modelpath-dev/Bitwiser-1q1/pull/31) — Prevent `Dolphin.gguf` from matching the Phi template family (Python & TypeScript)
 - [Richard-Ewing/agent-ship-guard#7](https://github.com/Richard-Ewing/agent-ship-guard/pull/7) — Zero-dependency SARIF 2.1.0 (`--sarif`) output for GitHub Code Scanning
 
-#### In Review (16)
-- [aniketatgithub/camelguard#69](https://github.com/aniketatgithub/camelguard/pull/69) — Validate `classes`/`confidentiality` containers in `tools_from_mcp`
-- [aniketatgithub/conformal-gate#87](https://github.com/aniketatgithub/conformal-gate/pull/87) — Reject invalid nonconformity scores in `conformal_quantile`
+#### In Review (18)
+- [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315) — Recognize ordinary `.hcl` files in language statistics
+- [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49) — SDK CLI error, timeout, and non-leak regression tests
+- [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267) — Accept multiple deduplicated job IDs across job action commands *(maintainer polished & queued for merge)*
 - [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24) — DNS `site_name()` validator, garage duty question fix, German cellar recognition
 - [Bash-Entertainment/bash-fighter#498](https://github.com/Bash-Entertainment/bash-fighter/pull/498) — Preserve invalid `?join=` fallback notice until match starts + 390px wrapping
-- [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267) — Accept multiple deduplicated job IDs across job action commands
+- [aniketatgithub/camelguard#69](https://github.com/aniketatgithub/camelguard/pull/69) — Validate `classes`/`confidentiality` containers in `tools_from_mcp`
+- [aniketatgithub/conformal-gate#87](https://github.com/aniketatgithub/conformal-gate/pull/87) — Reject invalid nonconformity scores in `conformal_quantile`
 - [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69) — Lexical CSS scanner for strings, comments, and escapes
 - [Aaqibhafeezkhan/NoCodeComments#233](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/233) — Nginx configuration comment-stripping profile
 - [Aaqibhafeezkhan/Form-Components-Builder#74](https://github.com/Aaqibhafeezkhan/Form-Components-Builder/pull/74) — Min/max selection counts for choice groups
