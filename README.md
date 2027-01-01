@@ -4,12 +4,13 @@ i write small developer tools in node.js and python, mostly around keeping secre
 
 ### projects
 
-- [envshroud](https://github.com/alessiocapelli9-max/envshroud): keeps `.env` values and api keys out of terminal output, ci logs, and mcp tool responses. zero dependencies, works as a cli, github action, or mcp server. on v0.5.1 with 3 merged community prs.
+- [envshroud](https://github.com/alessiocapelli9-max/envshroud): keeps `.env` values and api keys from showing up in terminal output, ci logs, and mcp tool responses. zero dependencies, works as a cli, github action, or mcp server. on v0.5.1 with 5 forks and 3 merged community prs.
+- [krillion-puffer-party-helper](https://github.com/alessiocapelli9-max/krillion-puffer-party-helper): chrome extension for krillion puffer party with offline rare-answer lookup, prompt detection, and optional local ai suggestions.
 - [relay](https://github.com/alessiocapelli9-max/relay): family caregiving app.
 
 ### open source
 
-26 merged out of 57 pull requests across 31 repositories (python, typescript, javascript). a few recent ones:
+32 merged out of 76 pull requests across python, typescript, and javascript. a few recent ones:
 
 - [liuhaolin07/vulngate#25](https://github.com/liuhaolin07/vulngate/pull/25): ruby `Gemfile.lock` adapter
 - [esploro-group/carveout#160](https://github.com/esploro-group/carveout/pull/160): strict boolean check in mcp `check_action`
