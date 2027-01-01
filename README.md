@@ -14,36 +14,31 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-**38 pull requests across 23 repositories** (16 owners/orgs — Python, TypeScript, and JavaScript):
+**39 pull requests across 23 repositories** (16 owners/orgs — Python, TypeScript, and JavaScript):
 
-#### Merged (12)
-- [Ibrahem-al/loadcap#284](https://github.com/Ibrahem-al/loadcap/pull/284) — Add `--all` to `pause` and `resume`
+#### Merged (15)
+- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24) — DNS `site_name()` validator, garage duty question fix, German cellar recognition
+- [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267), [#284](https://github.com/Ibrahem-al/loadcap/pull/284) — Multiple deduplicated job IDs; `pause --all` / `resume --all`
 - [study8677/architecture-copilot#315](https://github.com/study8677/architecture-copilot/pull/315) — Recognize ordinary `.hcl` files in language statistics
-- [faizan200991/DataForge-ML#50](https://github.com/faizan200991/DataForge-ML/pull/50) — Release archive tampering hardening, atomic staging & security tests
-- [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49) — SDK CLI error, timeout, and non-leak regression tests
-- [Richard-Ewing/planlock#4](https://github.com/Richard-Ewing/planlock/pull/4) — Python pytest structural test-integrity adapter
-- [Richard-Ewing/planlock#3](https://github.com/Richard-Ewing/planlock/pull/3) — `planlock hook install|uninstall|status` with worktree support
-- [Richard-Ewing/agent-ship-guard#8](https://github.com/Richard-Ewing/agent-ship-guard/pull/8) — `.shipguardignore` exclusions with DP globstar matcher
-- [Richard-Ewing/agent-ship-guard#7](https://github.com/Richard-Ewing/agent-ship-guard/pull/7) — Zero-dependency SARIF 2.1.0 (`--sarif`) output for GitHub Code Scanning
-- [Ibrahem-al/loadcap#267](https://github.com/Ibrahem-al/loadcap/pull/267) — Accept multiple deduplicated job IDs across pause, resume, stop, cancel, and stop-after-save
+- [faizan200991/DataForge-ML#49](https://github.com/faizan200991/DataForge-ML/pull/49), [#50](https://github.com/faizan200991/DataForge-ML/pull/50) — SDK CLI error/timeout/non-leak tests; release archive tampering hardening & atomic staging
+- [Richard-Ewing/planlock#3](https://github.com/Richard-Ewing/planlock/pull/3), [#4](https://github.com/Richard-Ewing/planlock/pull/4) — `planlock hook install|uninstall|status` with worktree support; Python pytest test-integrity adapter
+- [Richard-Ewing/agent-ship-guard#7](https://github.com/Richard-Ewing/agent-ship-guard/pull/7), [#8](https://github.com/Richard-Ewing/agent-ship-guard/pull/8) — Zero-dependency SARIF 2.1.0 (`--sarif`); `.shipguardignore` with DP globstar matcher
 - [modelpath-dev/Bitwiser-1q1#31](https://github.com/modelpath-dev/Bitwiser-1q1/pull/31) — Prevent `Dolphin.gguf` from matching the Phi template family (Python & TypeScript)
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 
-#### In Review (26)
-- [Ibrahem-al/loadcap#290](https://github.com/Ibrahem-al/loadcap/pull/290) — Print `Undo:` line after `slots set` / `slots remove`
-- [UnknownObject777/gstack-ui-qa#36](https://github.com/UnknownObject777/gstack-ui-qa/pull/36) — Linux + Windows GitHub Actions CI workflow
+#### In Review (23)
+- [bahadirgezer/open-house#27](https://github.com/bahadirgezer/open-house/pull/27) — Add `--preview <hostname>` to `deploy/steps.py`
+- [UnknownObject777/gstack-ui-qa#33](https://github.com/UnknownObject777/gstack-ui-qa/pull/33), [#34](https://github.com/UnknownObject777/gstack-ui-qa/pull/34), [#36](https://github.com/UnknownObject777/gstack-ui-qa/pull/36) — `run_id` path-traversal validation; run-relative & URL-encoded thumbnails; Linux + Windows CI workflow
 - [ostrojs/http#48](https://github.com/ostrojs/http/pull/48) — Edge-case unit tests for `Request.only/except/boolean` and `Response` helpers
 - [ostrojs/filesystem#32](https://github.com/ostrojs/filesystem/pull/32) — Implement `has()`, `delete()`, and `move()` on S3 adapter
 - [ostrojs/installer#42](https://github.com/ostrojs/installer/pull/42) — Set `typescript: false` in `config/app.js` for pure JS apps
 - [modelpath-dev/Bitwiser-1q1#33](https://github.com/modelpath-dev/Bitwiser-1q1/pull/33), [#35](https://github.com/modelpath-dev/Bitwiser-1q1/pull/35) — Skip symlink tests on Windows `WinError 1314`; run web tests in contributor checks workflow
-- [UnknownObject777/gstack-ui-qa#33](https://github.com/UnknownObject777/gstack-ui-qa/pull/33), [#34](https://github.com/UnknownObject777/gstack-ui-qa/pull/34) — Validate `run_id` against path traversal; resolve relative screenshot paths & URL-encode thumb links
 - [EricJunior1/savewise-statement-importer#17](https://github.com/EricJunior1/savewise-statement-importer/pull/17) — Reject impossible clock times in `parseStatementDate`
 - [Master-Bruce-Wayne/Xpenzee#43](https://github.com/Master-Bruce-Wayne/Xpenzee/pull/43) — Use unique React `useId()` for `Dialog` title label
-- [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69), [#70](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/70) — Lexical CSS scanner for strings/comments/escapes; `@-webkit-keyframes` import support
+- [Aaqibhafeezkhan/CSS-Animation-Studio#69](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/69), [#70](https://github.com/Aaqibhafeezkhan/CSS-Animation-Studio/pull/70) — Lexical CSS scanner; `@-webkit-keyframes` import support
 - [Aaqibhafeezkhan/NoCodeComments#233](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/233), [#234](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/234) — Nginx configuration profile; systemd unit-file profile
 - [Aaqibhafeezkhan/Form-Components-Builder#74](https://github.com/Aaqibhafeezkhan/Form-Components-Builder/pull/74), [#75](https://github.com/Aaqibhafeezkhan/Form-Components-Builder/pull/75) — Min/max selections for choice groups; synthetic sample submission JSON exporter
-- [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24) — DNS `site_name()` validator, garage duty question fix, German cellar recognition
 - [Bash-Entertainment/bash-fighter#498](https://github.com/Bash-Entertainment/bash-fighter/pull/498) — Preserve invalid `?join=` fallback notice until match starts + 390px wrapping
 - [aniketatgithub/camelguard#69](https://github.com/aniketatgithub/camelguard/pull/69) — Validate `classes`/`confidentiality` containers in `tools_from_mcp`
 - [aniketatgithub/conformal-gate#87](https://github.com/aniketatgithub/conformal-gate/pull/87) — Reject invalid nonconformity scores in `conformal_quantile`
