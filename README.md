@@ -1,4 +1,4 @@
-# hi, I'm alessio capelli
+# hi, i'm alessio capelli
 
 I build practical, zero-dependency developer tooling and open-source software focused on reliability & AI-agent workflows.
 
