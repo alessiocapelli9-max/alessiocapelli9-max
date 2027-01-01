@@ -14,7 +14,7 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - **[relay](https://github.com/alessiocapelli9-max/relay)** — Family caregiving app.
 
 ### Open Source Contributions
-**42 pull requests across 24 repositories** (17 owners/orgs — Python, TypeScript, and JavaScript):
+**45 pull requests across 24 repositories** (17 owners/orgs — Python, TypeScript, and JavaScript):
 
 #### Merged (16)
 - [bahadirgezer/open-house#22](https://github.com/bahadirgezer/open-house/pull/22), [#23](https://github.com/bahadirgezer/open-house/pull/23), [#24](https://github.com/bahadirgezer/open-house/pull/24), [#27](https://github.com/bahadirgezer/open-house/pull/27) — DNS `site_name()` validator, garage duty question fix, German cellar recognition, `--preview <hostname>`
@@ -27,7 +27,10 @@ I build practical, zero-dependency developer tooling and open-source software fo
 - [modelpath-dev/Facematch#129](https://github.com/modelpath-dev/Facematch/pull/129) — Skip non-S3 document URLs before S3 lookup
 - [nvk681/Gumo#11](https://github.com/nvk681/Gumo/pull/11) — Prevent duplicate-title crawl outputs from overwriting each other
 
-#### In Review (25)
+#### In Review (28)
+- [esploro-group/carveout#161](https://github.com/esploro-group/carveout/pull/161) — Mark scenarios as `not run` in `carveout report` when blocked by lint errors
+- [study8677/architecture-copilot#338](https://github.com/study8677/architecture-copilot/pull/338) — Recognize `Program.vb` as a .NET entry candidate
+- [bahadirgezer/open-house#32](https://github.com/bahadirgezer/open-house/pull/32) — Keep included garage after `no extra costs`
 - [esploro-group/carveout#160](https://github.com/esploro-group/carveout/pull/160) — Enforce `StrictBool` on MCP `check_action` `require_approved`
 - [study8677/architecture-copilot#336](https://github.com/study8677/architecture-copilot/pull/336) — Recognize named LuaRocks `.rockspec` manifests
 - [bahadirgezer/open-house#31](https://github.com/bahadirgezer/open-house/pull/31) — Recognise Dutch and French garage duty questions
