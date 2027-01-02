@@ -10,7 +10,7 @@ i write small developer tools in node.js and python, mostly around keeping secre
 
 ### open source
 
-32 merged out of 76 pull requests across python, typescript, and javascript. a few recent ones:
+51 merged out of 100 pull requests across 47 repositories in python, typescript, and javascript. a few recent ones:
 
 - [liuhaolin07/vulngate#25](https://github.com/liuhaolin07/vulngate/pull/25): ruby `Gemfile.lock` adapter
 - [esploro-group/carveout#160](https://github.com/esploro-group/carveout/pull/160): strict boolean check in mcp `check_action`
